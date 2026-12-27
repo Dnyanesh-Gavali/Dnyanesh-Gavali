@@ -1,6 +1,6 @@
 # Hi, I'm Dnyanesh 👋
 
-### AI & Computer Science Student | SVNIT Surat
+### AI 2nd Year Student | SVNIT Surat
 
 I'm interested in building intelligent software applications by combining **Machine Learning, Artificial Intelligence, and Full-Stack Development**.
 
@@ -8,7 +8,7 @@ I enjoy understanding how things work under the hood, experimenting with algorit
 
 ---
 
-### 🛠️ Tech Stack & Interests
+### Tech Stack & Interests
 
 **Programming Languages**
 
@@ -17,6 +17,7 @@ I enjoy understanding how things work under the hood, experimenting with algorit
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+
 
 **AI, ML & Data Science**
 
