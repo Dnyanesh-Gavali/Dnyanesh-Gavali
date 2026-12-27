@@ -17,11 +17,29 @@ jobs:
       - name: Checkout repository
         uses: actions/checkout@v4
 
-      - name: Generate LeetCode Dashboard
-        uses: gufran21/LeetCodeProfileGenerator@v1
+      - name: Setup Python
+        uses: actions/setup-python@v5
         with:
-          username: "3HzdziFxxL"
-          theme: "github_dark"
-          output_dir: "assets"
-          auto_commit: "true"
-          generate_dashboard: "true"
+          python-version: "3.11"
+
+      - name: Install LeetCode Generator
+        run: |
+          python -m pip install --upgrade pip
+          pip install leetcode-profile-generator
+
+      - name: Generate Dashboard
+        run: |
+          leetcode-profile \
+            --username "3HzdziFxxL" \
+            --theme github_dark \
+            --output ./assets \
+            --dashboard \
+            --no-cache
+
+      - name: Commit Dashboard
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/
+          git commit -m "Update LeetCode dashboard" || exit 0
+          git push
