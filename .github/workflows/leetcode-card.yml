@@ -20,7 +20,7 @@ jobs:
       - name: Generate LeetCode Card
         uses: Sagargupta16/leetcode-card-action@v1
         with:
-          username: YOUR_LEETCODE_USERNAME
+          username: 3HzdziFxxL
           theme: github-dark
           output: assets/leetcode.svg
 
