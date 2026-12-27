@@ -1,0 +1,47 @@
+<svg width="470" height="170"
+  viewBox="0 0 470 170"
+  xmlns="http://www.w3.org/2000/svg"
+  xmlns:xlink="http://www.w3.org/1999/xlink"
+  role="img"
+  aria-label="3HzdziFxxL's LeetCode Stats"
+>
+  <title>3HzdziFxxL's LeetCode Stats</title>
+  <desc>LeetCode profile stats for 3HzdziFxxL</desc>
+
+<defs>
+<linearGradient id="bg_grad" x1="0%" y1="0%" x2="0%" y2="100%"><stop offset="0%" stop-color="#0d1117"/><stop offset="100%" stop-color="#161b22"/></linearGradient>
+<filter id="card_shadow" x="-5%" y="-5%" width="110%" height="115%"><feDropShadow dx="0" dy="4" stdDeviation="8" flood-color="#00000060" flood-opacity="0.4"/></filter>
+<style>
+
+      @keyframes fadeIn { from { opacity: 0; transform: translateY(5px); } to { opacity: 1; transform: translateY(0); } }
+      .card-content { animation: fadeIn 0.4s ease-out; }
+      @media (prefers-reduced-motion: reduce) {
+        .card-content { animation: none; }
+      }
+    
+</style>
+</defs>
+<rect x="0.5" y="0.5" width="469" height="169" rx="12" fill="url(#bg_grad)" stroke="#30363d" stroke-width="1" filter="url(#card_shadow)"/>
+<g class="card-content">
+<clipPath id="avatar_clip"><circle cx="43.0" cy="43.0" r="21.0"/></clipPath>
+<image x="22" y="22" width="42" height="42" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAGAAAABgCAIAAABt+uBvAAAD0klEQVR4nO3cW0hTcRzA8bPtqLR5mUsz89bM1MS7FmgXS/ICkYj0kEUkFlEmaJBkDwaBQWSCFlpJpoUEQUlgGUn00AVtNZUiS2eZtkw0dcttKG07PQjr31B/PeT/nAO/Lz74/+/I/8cHN3YRJUnHghls8aR8DyD0EAgIgYAQCAiBgBAICIGAEAgIgYAQCAiBgBAICIGAEAgIgYAQCAiBgBAICIGAEAgIgYAQCAiBgBAICIGAEAgIgYAQCAiBgFg6x5w/XL8jPnuJCziG4+x2q81qnjMZzQb9xLB2oPP200Y64y0RJSCZVCaTyoCLpIwL67rCTe7juWqdf3habEZhdrGm/+XVtuqR8SEqYy44lIBTuqsyk3Y3ld0vzi3nawZ+gDiOs9ltTl+LXeylUB7MOHq5+BbNCR1Ruos59f5Lb0FVrtOmevX6DcExav+wGHViWECkUuHtuEkikaREpd042Vp4MY/qoHwBLdjQmG5oTDf/vdxNcTr/XFpcptxN4bggNjSp9nhzSV0BzakE+hhkmTNXNJdWtpyaNk2S+6lR24tyymhOIlCg+Tq0bRVNpUazwbEjkUjytu4P8KH3h6eCBmIYpuvDs5YnDeRDuFLhTfOXSOhADMM0Pa57N9RN7myK3EztdBEAMQzT+vy2nbM7lt7uK/PTC+kcLQ6gdk2rfmKY3EkOT6VztDiAGIYZGf9MLgN9Q+icKxqg/q995NJLoaRzrmiAJgxj5FLh5k7nXNEAjU7pySUro/QaQDRAUz9/kEsp+ObJf0o0QHyFQEAIBIRAQKIBUnn6kEuOeOWxrIkGaI0qkFxabVY654oGyEfpRy7NsyY654oGKDwgilyS76Ita6IBCvZTk8vRyRE654oDaGfiriDfteROz+BrOkeLA2jPtgPkB7NGs+FmxxU6R4sAaF/6ofiwjeSOVtdJ7XShA0WrEwqyiljpn9fuMxZjw8MaagMIGmhLdHrVkWsqj7+eIj7oujf47SO1GQT0yapT5Xsrs5JzPORe5KZW11V99yzNMYQFFBeaHKNOSI5IiQiK9vXyc7p1QN93op7ShxmO+AGKDIl5UeN8N2FlLCtzWexHegY1JXUFljnzMo/mHD9ArJRlXf/1aNPsTPur1gt3zizrSIslrLuYUzMWY/egpvHRpb7ht3zNICAgO2e32n5Z5ixG0/T3KX3vpzfX22v5HoqR4L/oWjpBPw8SQggEhEBACASEQEAIBIRAQAgEhEBACASEQEAIBIRAQAgEhEBACASEQEAIBIRAQAgEhEBACASEQEAIBIRAQAgEhEBACAT0G2kb8SeWW4GhAAAAAElFTkSuQmCC" clip-path="url(#avatar_clip)" preserveAspectRatio="xMidYMid slice"/>
+<text x="76" y="40" font-size="18" fill="#e6edf3" font-family="'Segoe UI', Roboto, 'Helvetica Neue', Ubuntu, sans-serif" font-weight="bold">Dnyanesh Gavali</text>
+<rect x="239.0" y="24" width="151.2" height="20" rx="10" fill="#21262d" fill-opacity="0.6" stroke="#ffa116" stroke-width="0.8"/>
+<g transform="translate(245.0,28) scale(0.5)"><path d="M12 1L3 5v6c0 5.55 3.84 10.74 9 12 5.16-1.26 9-6.45 9-12V5l-9-4Zm0 10.99h7c-.53 4.12-3.28 7.79-7 8.94V12H5V6.3l7-3.11v8.8Z" fill="#ffa116"/></g>
+<text x="260.0" y="38" font-size="10" fill="#ffa116" font-family="'Segoe UI', Roboto, 'Helvetica Neue', Ubuntu, sans-serif" font-weight="bold">Level: Intermediate</text>
+<text x="76" y="58" font-size="11" fill="#8b949e" font-family="'Segoe UI', Roboto, 'Helvetica Neue', Ubuntu, sans-serif" font-weight="normal">@3HzdziFxxL</text>
+<line x1="22" y1="78" x2="448" y2="78" stroke="#21262d" stroke-width="1"/>
+<g transform="translate(22,92) scale(0.5833333333333334)"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2Zm-1 17.93c-3.95-.49-7-3.85-7-7.93 0-.62.08-1.21.21-1.79L9 15v1c0 1.1.9 2 2 2v1.93Zm6.9-2.54c-.26-.81-1-1.39-1.9-1.39h-1v-3c0-.55-.45-1-1-1H8v-2h2c.55 0 1-.45 1-1V7h2c1.1 0 2-.9 2-2v-.41c2.93 1.19 5 4.06 5 7.41 0 2.08-.8 3.97-2.1 5.39Z" fill="#8b949e"/></g>
+<text x="42" y="104" font-size="11" fill="#8b949e" font-family="'Segoe UI', Roboto, 'Helvetica Neue', Ubuntu, sans-serif" font-weight="normal">Global Rank:</text>
+<text x="124" y="104" font-size="12" fill="#c9d1d9" font-family="'Segoe UI', Roboto, 'Helvetica Neue', Ubuntu, sans-serif" font-weight="bold">#1,415,202</text>
+<g transform="translate(245.0,92) scale(0.5833333333333334)"><path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41L9 16.17Z" fill="#8b949e"/></g>
+<text x="265.0" y="104" font-size="11" fill="#8b949e" font-family="'Segoe UI', Roboto, 'Helvetica Neue', Ubuntu, sans-serif" font-weight="normal">Total Solved:</text>
+<text x="347.0" y="104" font-size="12" fill="#c9d1d9" font-family="'Segoe UI', Roboto, 'Helvetica Neue', Ubuntu, sans-serif" font-weight="bold">128</text>
+<g transform="translate(22,116) scale(0.5833333333333334)"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2Zm0 18c-4.42 0-8-3.58-8-8s3.58-8 8-8 8 3.58 8 8-3.58 8-8 8Zm0-14c-3.31 0-6 2.69-6 6s2.69 6 6 6 6-2.69 6-6-2.69-6-6-6Zm0 10c-2.21 0-4-1.79-4-4s1.79-4 4-4 4 1.79 4 4-1.79 4-4 4Zm0-6c-1.1 0-2 .9-2 2s.9 2 2 2 2-.9 2-2-.9-2-2-2Z" fill="#8b949e"/></g>
+<text x="42" y="128" font-size="11" fill="#8b949e" font-family="'Segoe UI', Roboto, 'Helvetica Neue', Ubuntu, sans-serif" font-weight="normal">Acceptance:</text>
+<text x="124" y="128" font-size="12" fill="#c9d1d9" font-family="'Segoe UI', Roboto, 'Helvetica Neue', Ubuntu, sans-serif" font-weight="bold">3.1%</text>
+<g transform="translate(245.0,116) scale(0.5833333333333334)"><path d="M13.5 2C13.5 2 7 8.5 7 14C7 17.58 9.92 20.5 13.5 20.5C17.08 20.5 20 17.58 20 14C20 12.2 19.3 10.5 18.2 9.2C17.9 10.5 17 11.5 15.8 11.8C15.8 9.5 14.7 7 13.5 2Z" fill="#8b949e"/></g>
+<text x="265.0" y="128" font-size="11" fill="#8b949e" font-family="'Segoe UI', Roboto, 'Helvetica Neue', Ubuntu, sans-serif" font-weight="normal">Max Streak:</text>
+<text x="347.0" y="128" font-size="12" fill="#c9d1d9" font-family="'Segoe UI', Roboto, 'Helvetica Neue', Ubuntu, sans-serif" font-weight="bold">10</text>
+</g>
+</svg>
