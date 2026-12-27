@@ -1,9 +1,9 @@
 
-name: Update LeetCode Statistics
+name: Update LeetCode Dashboard
 
 on:
   schedule:
-    - cron: "30 6 * * *"
+    - cron: "0 0 * * *"
   workflow_dispatch:
 
 permissions:
@@ -17,17 +17,11 @@ jobs:
       - name: Checkout repository
         uses: actions/checkout@v4
 
-      - name: Generate LeetCode Card
-        uses: Sagargupta16/leetcode-card-action@v1
+      - name: Generate LeetCode Dashboard
+        uses: gufran21/LeetCodeProfileGenerator@v1
         with:
-          username: 3HzdziFxxL
-          theme: github-dark
-          output: assets/leetcode.svg
-
-      - name: Commit updated statistics
-        run: |
-          git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add assets/leetcode.svg
-          git commit -m "Update LeetCode statistics" || exit 0
-          git push
+          username: "3HzdziFxxL"
+          theme: "github_dark"
+          output_dir: "assets"
+          auto_commit: "true"
+          generate_dashboard: "true"
