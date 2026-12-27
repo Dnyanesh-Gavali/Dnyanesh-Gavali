@@ -75,4 +75,4 @@ I enjoy understanding how things work under the hood, experimenting with algorit
 
 [![GitHub](https://img.shields.io/badge/GitHub-Dnyanesh--Gavali-181717?style=for-the-badge&logo=github)](https://github.com/Dnyanesh-Gavali)
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)](YOUR_LINKEDIN_URL)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/dnyanesh-gavali-823b9b383/)
