@@ -67,7 +67,9 @@ I enjoy understanding how things work under the hood, experimenting with algorit
 
 ### 📊 GitHub Statistics
 
+![GitHub Stats](./profile/stats.svg)
 
+![Top Languages](./profile/top-langs.svg)
 
 ---
 
