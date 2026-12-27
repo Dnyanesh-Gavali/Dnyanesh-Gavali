@@ -73,13 +73,15 @@ I enjoy understanding how things work under the hood, experimenting with algorit
 
 ---
 
+
 ### LeetCode Statistics
 
 <p align="center">
-  <a href="https://leetcode.com/u/YOUR_LEETCODE_USERNAME/">
-    <img src="./assets/leetcode.svg" width="100%" alt="LeetCode Statistics"/>
-  </a>
+  <img src="./assets/dashboard.svg"
+       alt="LeetCode Dashboard"
+       width="100%" />
 </p>
+
 
 
 ### Connect With Me
