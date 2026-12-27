@@ -8,7 +8,7 @@ I enjoy understanding how things work under the hood, experimenting with algorit
 
 ---
 
-### Tech Stack & Interests
+### 🛠️ Tech Stack & Interests
 
 **Programming Languages**
 
@@ -18,13 +18,11 @@ I enjoy understanding how things work under the hood, experimenting with algorit
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 
-
 **AI, ML & Data Science**
 
 ![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
-![Machine Learning](https://img.shields.io/badge/Machine_Learning-102230?style=for-the-badge)
-![Deep Learning](https://img.shields.io/badge/Deep_Learning-8A2BE2?style=for-the-badge)
-![Neural Networks](https://img.shields.io/badge/Neural_Networks-FF6F00?style=for-the-badge)
+![Scikit-learn](https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
 
 **Web Development**
 
@@ -38,6 +36,8 @@ I enjoy understanding how things work under the hood, experimenting with algorit
 **Databases & Tools**
 
 ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![PL/SQL](https://img.shields.io/badge/PL%2FSQL-F80000?style=for-the-badge&logo=oracle&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 ![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
@@ -59,17 +59,18 @@ I enjoy understanding how things work under the hood, experimenting with algorit
 ### 🎯 Currently Exploring
 
 ![Machine Learning](https://img.shields.io/badge/Machine_Learning-102230?style=flat-square)
-![Deep Learning](https://img.shields.io/badge/Deep_Learning-8A2BE2?style=flat-square)
+![Neural Networks](https://img.shields.io/badge/Neural_Networks-FF6F00?style=flat-square)
 ![DSA](https://img.shields.io/badge/Data_Structures_&_Algorithms-00599C?style=flat-square)
-![AI Applications](https://img.shields.io/badge/AI_Applications-FF6F00?style=flat-square)
+![Software Development](https://img.shields.io/badge/Software_Development-0078D4?style=flat-square)
 
 ---
 
 ### 📊 GitHub Statistics
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Dnyanesh-Gavali&show_icons=true&theme=transparent&hide_border=true)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Dnyanesh-Gavali&layout=compact&theme=transparent&hide_border=true)
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=Dnyanesh-Gavali&show_icons=true&hide_border=true&theme=transparent" height="165" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Dnyanesh-Gavali&layout=compact&hide_border=true&theme=transparent" height="165" />
+</p>
 
 ---
 
