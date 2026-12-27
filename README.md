@@ -76,11 +76,7 @@ I enjoy understanding how things work under the hood, experimenting with algorit
 
 ### LeetCode Statistics
 
-<p align="center">
-  <img src="./assets/dashboard.svg"
-       alt="LeetCode Dashboard"
-       width="100%" />
-</p>
+[![LeetCode Stats](https://leetcard.jacoblin.cool/3HzdziFxxL?theme=dark&font=JetBrains%20Mono&ext=heatmap)](https://leetcode.com/u/3HzdziFxxL/)
 
 
 
