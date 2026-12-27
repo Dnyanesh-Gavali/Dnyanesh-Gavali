@@ -8,7 +8,7 @@ I enjoy understanding how things work under the hood, experimenting with algorit
 
 ---
 
-### 🛠️ Tech Stack & Interests
+### Tech Stack & Interests
 
 **Programming Languages**
 
@@ -44,7 +44,7 @@ I enjoy understanding how things work under the hood, experimenting with algorit
 
 ---
 
-### 🚀 Featured Projects
+### Featured Projects
 
 | Project | Description |
 |---|---|
@@ -56,7 +56,7 @@ I enjoy understanding how things work under the hood, experimenting with algorit
 
 ---
 
-### 🎯 Currently Exploring
+### Currently Exploring
 
 ![Machine Learning](https://img.shields.io/badge/Machine_Learning-102230?style=flat-square)
 ![Neural Networks](https://img.shields.io/badge/Neural_Networks-FF6F00?style=flat-square)
@@ -65,7 +65,7 @@ I enjoy understanding how things work under the hood, experimenting with algorit
 
 ---
 
-### 📊 GitHub Statistics
+### GitHub Statistics
 
 ![GitHub Stats](./profile/stats.svg)
 
@@ -73,7 +73,16 @@ I enjoy understanding how things work under the hood, experimenting with algorit
 
 ---
 
-### 📫 Connect With Me
+### LeetCode Statistics
+
+<p align="center">
+  <a href="https://leetcode.com/u/YOUR_LEETCODE_USERNAME/">
+    <img src="./assets/leetcode.svg" width="100%" alt="LeetCode Statistics"/>
+  </a>
+</p>
+
+
+### Connect With Me
 
 [![GitHub](https://img.shields.io/badge/GitHub-Dnyanesh--Gavali-181717?style=for-the-badge&logo=github)](https://github.com/Dnyanesh-Gavali)
 
